@@ -1,0 +1,18 @@
+# Microdatos y derivados a nivel de respuesta: mantenerlos fuera del repositorio público.
+data/raw/*
+!data/raw/.gitkeep
+data/clean/*
+!data/clean/.gitkeep
+/survey_results_public.csv
+
+# Instrucciones y memoria locales del espacio de trabajo; no son entregables.
+.agents/
+AGENTS.md
+CLAUDE.md
+memory.md
+
+# Estado local de RStudio y gráficos temporales
+.RData
+.Rhistory
+.Rproj.user/
+Rplots.pdf

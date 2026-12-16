@@ -1,0 +1,121 @@
+"DevType","banda_experiencia","n","n_confianza","n_otros","porcentaje_confianza","publicable","etiqueta","porcentaje_publicable"
+"AI/ML engineer","3-5 años",105,57,48,54.2857142857143,TRUE,"n=105
+54.3%",54.2857142857143
+"AI/ML engineer","6-10 años",111,52,59,46.8468468468468,TRUE,"n=111
+46.8%",46.8468468468468
+"AI/ML engineer","11-20 años",91,46,45,50.5494505494505,TRUE,"n=91
+50.5%",50.5494505494505
+"Academic researcher","3-5 años",184,47,137,25.5434782608696,TRUE,"n=184
+25.5%",25.5434782608696
+"Academic researcher","6-10 años",178,45,133,25.2808988764045,TRUE,"n=178
+25.3%",25.2808988764045
+"Academic researcher","11-20 años",168,48,120,28.5714285714286,TRUE,"n=168
+28.6%",28.5714285714286
+"Academic researcher","21 o más años",144,39,105,27.0833333333333,TRUE,"n=144
+27.1%",27.0833333333333
+"Architect, software or solutions","3-5 años",93,32,61,34.4086021505376,TRUE,"n=93
+34.4%",34.4086021505376
+"Architect, software or solutions","6-10 años",272,84,188,30.8823529411765,TRUE,"n=272
+30.9%",30.8823529411765
+"Architect, software or solutions","11-20 años",811,302,509,37.2379778051788,TRUE,"n=811
+37.2%",37.2379778051788
+"Architect, software or solutions","21 o más años",891,282,609,31.6498316498317,TRUE,"n=891
+31.6%",31.6498316498317
+"Data engineer","3-5 años",114,56,58,49.1228070175439,TRUE,"n=114
+49.1%",49.1228070175439
+"Data engineer","6-10 años",152,53,99,34.8684210526316,TRUE,"n=152
+34.9%",34.8684210526316
+"Data engineer","11-20 años",161,67,94,41.6149068322981,TRUE,"n=161
+41.6%",41.6149068322981
+"Data engineer","21 o más años",108,37,71,34.2592592592593,TRUE,"n=108
+34.3%",34.2592592592593
+"Data scientist","3-5 años",93,35,58,37.6344086021505,TRUE,"n=93
+37.6%",37.6344086021505
+"Data scientist","6-10 años",117,51,66,43.5897435897436,TRUE,"n=117
+43.6%",43.5897435897436
+"Data scientist","11-20 años",110,45,65,40.9090909090909,TRUE,"n=110
+40.9%",40.9090909090909
+"DevOps engineer or professional","3-5 años",122,30,92,24.5901639344262,TRUE,"n=122
+24.6%",24.5901639344262
+"DevOps engineer or professional","6-10 años",195,67,128,34.3589743589744,TRUE,"n=195
+34.4%",34.3589743589744
+"DevOps engineer or professional","11-20 años",263,79,184,30.0380228136882,TRUE,"n=263
+30%",30.0380228136882
+"DevOps engineer or professional","21 o más años",193,56,137,29.0155440414508,TRUE,"n=193
+29%",29.0155440414508
+"Developer, back-end","1-2 años",384,124,260,32.2916666666667,TRUE,"n=384
+32.3%",32.2916666666667
+"Developer, back-end","3-5 años",788,273,515,34.6446700507614,TRUE,"n=788
+34.6%",34.6446700507614
+"Developer, back-end","6-10 años",1226,393,833,32.0554649265905,TRUE,"n=1226
+32.1%",32.0554649265905
+"Developer, back-end","11-20 años",1537,453,1084,29.4729993493819,TRUE,"n=1537
+29.5%",29.4729993493819
+"Developer, back-end","21 o más años",824,206,618,25,TRUE,"n=824
+25%",25
+"Developer, desktop or enterprise applications","3-5 años",208,54,154,25.9615384615385,TRUE,"n=208
+26%",25.9615384615385
+"Developer, desktop or enterprise applications","6-10 años",254,59,195,23.2283464566929,TRUE,"n=254
+23.2%",23.2283464566929
+"Developer, desktop or enterprise applications","11-20 años",347,95,252,27.3775216138329,TRUE,"n=347
+27.4%",27.3775216138329
+"Developer, desktop or enterprise applications","21 o más años",552,179,373,32.4275362318841,TRUE,"n=552
+32.4%",32.4275362318841
+"Developer, embedded applications or devices","3-5 años",175,33,142,18.8571428571429,TRUE,"n=175
+18.9%",18.8571428571429
+"Developer, embedded applications or devices","6-10 años",210,47,163,22.3809523809524,TRUE,"n=210
+22.4%",22.3809523809524
+"Developer, embedded applications or devices","11-20 años",234,52,182,22.2222222222222,TRUE,"n=234
+22.2%",22.2222222222222
+"Developer, embedded applications or devices","21 o más años",245,56,189,22.8571428571429,TRUE,"n=245
+22.9%",22.8571428571429
+"Developer, front-end","1-2 años",190,96,94,50.5263157894737,TRUE,"n=190
+50.5%",50.5263157894737
+"Developer, front-end","3-5 años",272,102,170,37.5,TRUE,"n=272
+37.5%",37.5
+"Developer, front-end","6-10 años",419,160,259,38.1861575178998,TRUE,"n=419
+38.2%",38.1861575178998
+"Developer, front-end","11-20 años",384,137,247,35.6770833333333,TRUE,"n=384
+35.7%",35.6770833333333
+"Developer, front-end","21 o más años",145,55,90,37.9310344827586,TRUE,"n=145
+37.9%",37.9310344827586
+"Developer, full-stack","1-2 años",914,331,583,36.2144420131291,TRUE,"n=914
+36.2%",36.2144420131291
+"Developer, full-stack","3-5 años",1683,599,1084,35.5912061794415,TRUE,"n=1683
+35.6%",35.5912061794415
+"Developer, full-stack","6-10 años",2249,732,1517,32.5477990217875,TRUE,"n=2249
+32.5%",32.5477990217875
+"Developer, full-stack","11-20 años",2635,874,1761,33.168880455408,TRUE,"n=2635
+33.2%",33.168880455408
+"Developer, full-stack","21 o más años",1753,540,1213,30.8043354249857,TRUE,"n=1753
+30.8%",30.8043354249857
+"Developer, mobile","1-2 años",84,35,49,41.6666666666667,TRUE,"n=84
+41.7%",41.6666666666667
+"Developer, mobile","3-5 años",181,94,87,51.9337016574586,TRUE,"n=181
+51.9%",51.9337016574586
+"Developer, mobile","6-10 años",281,136,145,48.3985765124555,TRUE,"n=281
+48.4%",48.3985765124555
+"Developer, mobile","11-20 años",316,105,211,33.2278481012658,TRUE,"n=316
+33.2%",33.2278481012658
+"Developer, mobile","21 o más años",127,38,89,29.9212598425197,TRUE,"n=127
+29.9%",29.9212598425197
+"Engineering manager","6-10 años",146,59,87,40.4109589041096,TRUE,"n=146
+40.4%",40.4109589041096
+"Engineering manager","11-20 años",374,135,239,36.096256684492,TRUE,"n=374
+36.1%",36.096256684492
+"Engineering manager","21 o más años",286,99,187,34.6153846153846,TRUE,"n=286
+34.6%",34.6153846153846
+"Other (please specify):","1-2 años",121,34,87,28.099173553719,TRUE,"n=121
+28.1%",28.099173553719
+"Other (please specify):","3-5 años",164,45,119,27.4390243902439,TRUE,"n=164
+27.4%",27.4390243902439
+"Other (please specify):","6-10 años",235,62,173,26.3829787234043,TRUE,"n=235
+26.4%",26.3829787234043
+"Other (please specify):","11-20 años",319,88,231,27.5862068965517,TRUE,"n=319
+27.6%",27.5862068965517
+"Other (please specify):","21 o más años",356,90,266,25.2808988764045,TRUE,"n=356
+25.3%",25.2808988764045
+"Student","1-2 años",443,159,284,35.8916478555305,TRUE,"n=443
+35.9%",35.8916478555305
+"Student","3-5 años",170,53,117,31.1764705882353,TRUE,"n=170
+31.2%",31.1764705882353

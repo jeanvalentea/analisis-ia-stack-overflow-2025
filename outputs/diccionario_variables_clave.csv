@@ -1,0 +1,5 @@
+"variable","significado"
+"WorkExp","How many years of professional work experience do you have? Please round to the nearest whole number, excluding any decimal points.  If your answer is '0', please leave blank."
+"DevType","Which of the following describes your current job or the job you had for the most time in the past year?"
+"AISelect","Do you currently use AI tools in your development process?"
+"AIAcc","How much do you trust the accuracy of the output from AI tools as part of your development workflow?"

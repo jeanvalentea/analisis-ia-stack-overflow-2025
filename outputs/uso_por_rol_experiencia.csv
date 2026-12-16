@@ -1,0 +1,61 @@
+"DevType","banda_experiencia","AISelect","cantidad","base","porcentaje"
+"Architect, software or solutions","11-20 años","No, and I don't plan to",74,818,9.04645476772616
+"Architect, software or solutions","11-20 años","No, but I plan to soon",49,818,5.99022004889976
+"Architect, software or solutions","11-20 años","Yes, I use AI tools daily",437,818,53.4229828850856
+"Architect, software or solutions","11-20 años","Yes, I use AI tools monthly or infrequently",113,818,13.8141809290954
+"Architect, software or solutions","11-20 años","Yes, I use AI tools weekly",145,818,17.7261613691932
+"Architect, software or solutions","21 o más años","No, and I don't plan to",129,898,14.3652561247216
+"Architect, software or solutions","21 o más años","No, but I plan to soon",63,898,7.01559020044543
+"Architect, software or solutions","21 o más años","Yes, I use AI tools daily",415,898,46.2138084632517
+"Architect, software or solutions","21 o más años","Yes, I use AI tools monthly or infrequently",116,898,12.9175946547884
+"Architect, software or solutions","21 o más años","Yes, I use AI tools weekly",175,898,19.4877505567929
+"Developer, back-end","6-10 años","No, and I don't plan to",149,1243,11.9871279163315
+"Developer, back-end","6-10 años","No, but I plan to soon",55,1243,4.42477876106195
+"Developer, back-end","6-10 años","Yes, I use AI tools daily",643,1243,51.7296862429606
+"Developer, back-end","6-10 años","Yes, I use AI tools monthly or infrequently",152,1243,12.2284794851167
+"Developer, back-end","6-10 años","Yes, I use AI tools weekly",244,1243,19.6299275945294
+"Developer, back-end","11-20 años","No, and I don't plan to",245,1552,15.7860824742268
+"Developer, back-end","11-20 años","No, but I plan to soon",86,1552,5.54123711340206
+"Developer, back-end","11-20 años","Yes, I use AI tools daily",707,1552,45.5541237113402
+"Developer, back-end","11-20 años","Yes, I use AI tools monthly or infrequently",226,1552,14.5618556701031
+"Developer, back-end","11-20 años","Yes, I use AI tools weekly",288,1552,18.5567010309278
+"Developer, back-end","21 o más años","No, and I don't plan to",147,826,17.7966101694915
+"Developer, back-end","21 o más años","No, but I plan to soon",55,826,6.65859564164649
+"Developer, back-end","21 o más años","Yes, I use AI tools daily",358,826,43.3414043583535
+"Developer, back-end","21 o más años","Yes, I use AI tools monthly or infrequently",123,826,14.8910411622276
+"Developer, back-end","21 o más años","Yes, I use AI tools weekly",143,826,17.3123486682809
+"Developer, desktop or enterprise applications","21 o más años","No, and I don't plan to",137,557,24.5960502692998
+"Developer, desktop or enterprise applications","21 o más años","No, but I plan to soon",72,557,12.9263913824057
+"Developer, desktop or enterprise applications","21 o más años","Yes, I use AI tools daily",147,557,26.3913824057451
+"Developer, desktop or enterprise applications","21 o más años","Yes, I use AI tools monthly or infrequently",108,557,19.3895870736086
+"Developer, desktop or enterprise applications","21 o más años","Yes, I use AI tools weekly",93,557,16.6965888689408
+"Developer, embedded applications or devices","21 o más años","No, and I don't plan to",79,246,32.1138211382114
+"Developer, embedded applications or devices","21 o más años","No, but I plan to soon",30,246,12.1951219512195
+"Developer, embedded applications or devices","21 o más años","Yes, I use AI tools daily",61,246,24.7967479674797
+"Developer, embedded applications or devices","21 o más años","Yes, I use AI tools monthly or infrequently",36,246,14.6341463414634
+"Developer, embedded applications or devices","21 o más años","Yes, I use AI tools weekly",40,246,16.260162601626
+"Developer, full-stack","3-5 años","No, and I don't plan to",187,1716,10.8974358974359
+"Developer, full-stack","3-5 años","No, but I plan to soon",46,1716,2.68065268065268
+"Developer, full-stack","3-5 años","Yes, I use AI tools daily",968,1716,56.4102564102564
+"Developer, full-stack","3-5 años","Yes, I use AI tools monthly or infrequently",206,1716,12.004662004662
+"Developer, full-stack","3-5 años","Yes, I use AI tools weekly",309,1716,18.006993006993
+"Developer, full-stack","6-10 años","No, and I don't plan to",306,2267,13.4980149977944
+"Developer, full-stack","6-10 años","No, but I plan to soon",79,2267,3.48478164975739
+"Developer, full-stack","6-10 años","Yes, I use AI tools daily",1226,2267,54.0802823114248
+"Developer, full-stack","6-10 años","Yes, I use AI tools monthly or infrequently",300,2267,13.2333480370534
+"Developer, full-stack","6-10 años","Yes, I use AI tools weekly",356,2267,15.70357300397
+"Developer, full-stack","11-20 años","No, and I don't plan to",361,2652,13.6123680241327
+"Developer, full-stack","11-20 años","No, but I plan to soon",124,2652,4.67571644042232
+"Developer, full-stack","11-20 años","Yes, I use AI tools daily",1395,2652,52.6018099547511
+"Developer, full-stack","11-20 años","Yes, I use AI tools monthly or infrequently",322,2652,12.1417797888386
+"Developer, full-stack","11-20 años","Yes, I use AI tools weekly",450,2652,16.9683257918552
+"Developer, full-stack","21 o más años","No, and I don't plan to",329,1764,18.6507936507937
+"Developer, full-stack","21 o más años","No, but I plan to soon",118,1764,6.68934240362812
+"Developer, full-stack","21 o más años","Yes, I use AI tools daily",802,1764,45.4648526077098
+"Developer, full-stack","21 o más años","Yes, I use AI tools monthly or infrequently",231,1764,13.0952380952381
+"Developer, full-stack","21 o más años","Yes, I use AI tools weekly",284,1764,16.0997732426304
+"Other (please specify):","21 o más años","No, and I don't plan to",89,360,24.7222222222222
+"Other (please specify):","21 o más años","No, but I plan to soon",30,360,8.33333333333333
+"Other (please specify):","21 o más años","Yes, I use AI tools daily",112,360,31.1111111111111
+"Other (please specify):","21 o más años","Yes, I use AI tools monthly or infrequently",62,360,17.2222222222222
+"Other (please specify):","21 o más años","Yes, I use AI tools weekly",67,360,18.6111111111111

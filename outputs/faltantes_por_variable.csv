@@ -1,0 +1,171 @@
+"variable","cantidad_faltantes","porcentaje_faltantes","publicable"
+"AIAgentObsWrite",48850,99.44,TRUE
+"SOTagsWant Entry",48690,99.12,TRUE
+"SOTagsHaveEntry",48663,99.06,TRUE
+"AIModelsWantEntry",48646,99.03,TRUE
+"AIAgentOrchWrite",48644,99.02,TRUE
+"JobSatPoints_15_TEXT",48458,98.65,TRUE
+"AIAgentKnowWrite",48357,98.44,TRUE
+"AIModelsHaveEntry",48345,98.42,TRUE
+"SO_Actions_15_TEXT",48296,98.32,TRUE
+"AIAgentExtWrite",48263,98.25,TRUE
+"CommPlatformWantEntr",47935,97.58,TRUE
+"CommPlatformHaveEntr",47643,96.99,TRUE
+"DatabaseWantEntry",47594,96.89,TRUE
+"OfficeStackWantEntry",47502,96.7,TRUE
+"TechOppose_15_TEXT",47471,96.64,TRUE
+"TechEndorse_13_TEXT",47109,95.9,TRUE
+"DevEnvWantEntry",47011,95.7,TRUE
+"DatabaseHaveEntry",46972,95.62,TRUE
+"OfficeStackHaveEntry",46532,94.73,TRUE
+"WebframeWantEntry",46494,94.65,TRUE
+"AIAgentObserveSecure",46432,94.52,TRUE
+"DevEnvHaveEntry",46362,94.38,TRUE
+"PlatformWantEntry",46026,93.7,TRUE
+"LanguagesWantEntry",45978,93.6,TRUE
+"WebframeHaveEntry",45829,93.29,TRUE
+"AIAgentKnowledge",45723,93.08,TRUE
+"AIAgentOrchestration",45363,92.35,TRUE
+"AIAgentImpactStrongly disagree",45347,92.31,TRUE
+"PlatformHaveEntry",45170,91.95,TRUE
+"LanguagesHaveEntry",45147,91.91,TRUE
+"AIAgentImpactSomewhat disagree",43339,88.23,TRUE
+"AgentUsesGeneral",43323,88.19,TRUE
+"AIAgentImpactStrongly agree",42441,86.4,TRUE
+"AIAgentExternal",40797,83.05,TRUE
+"AIAgentChallengesStrongly disagree",39818,81.06,TRUE
+"AIAgentImpactNeutral",39458,80.32,TRUE
+"AIAgentImpactSomewhat agree",38988,79.37,TRUE
+"AIToolCurrently mostly AI",37913,77.18,TRUE
+"AIModelsAdmired",37851,77.05,TRUE
+"AIModelsWantToWorkWith",37291,75.91,TRUE
+"AIAgentChallengesSomewhat disagree",37007,75.34,TRUE
+"SOTagsAdmired",36894,75.11,TRUE
+"AIAgent_Uses",36816,74.95,TRUE
+"AIToolPlan to mostly use AI",36322,73.94,TRUE
+"SOTagsWantToWorkWith",35547,72.36,TRUE
+"WebframeAdmired",33426,68.05,TRUE
+"AIModelsHaveWorkedWith",32862,66.9,TRUE
+"DatabaseAdmired",31841,64.82,TRUE
+"WebframeWantToWorkWith",31500,64.12,TRUE
+"PlatformAdmired",31319,63.76,TRUE
+"SOTagsHaveWorkedWith",31217,63.55,TRUE
+"PlatformWantToWorkWith",29727,60.52,TRUE
+"DevEnvsAdmired",29653,60.36,TRUE
+"DatabaseWantToWorkWith",29405,59.86,TRUE
+"DevEnvsWantToWorkWith",28531,58.08,TRUE
+"AIToolCurrently partially AI",28120,57.24,TRUE
+"AIAgentChallengesNeutral",27844,56.68,TRUE
+"AIAgentChallengesSomewhat agree",27196,55.36,TRUE
+"OfficeStackAsyncAdmired",26938,54.84,TRUE
+"AIToolPlan to partially use AI",26592,54.13,TRUE
+"AIOpen",26588,54.13,TRUE
+"SO_Dev_Content",26303,53.55,TRUE
+"CommPlatformAdmired",26267,53.47,TRUE
+"WebframeHaveWorkedWith",26153,53.24,TRUE
+"AIAgentChallengesStrongly agree",26041,53.01,TRUE
+"OfficeStackAsyncWantToWorkWith",25940,52.81,TRUE
+"CommPlatformWantToWorkWith",25793,52.51,TRUE
+"LanguageAdmired",25676,52.27,TRUE
+"ConvertedCompYearly",25195,51.29,TRUE
+"PlatformHaveWorkedWith",24889,50.67,TRUE
+"SO_Actions_16",24802,50.49,TRUE
+"CompTotal",24284,49.44,TRUE
+"JobSatPoints_1",24206,49.28,TRUE
+"JobSatPoints_4",24206,49.28,TRUE
+"JobSatPoints_5",24206,49.28,TRUE
+"JobSatPoints_6",24206,49.28,TRUE
+"JobSatPoints_7",24206,49.28,TRUE
+"JobSatPoints_8",24206,49.28,TRUE
+"JobSatPoints_9",24206,49.28,TRUE
+"JobSatPoints_10",24206,49.28,TRUE
+"JobSatPoints_11",24206,49.28,TRUE
+"JobSatPoints_13",24206,49.28,TRUE
+"JobSatPoints_14",24206,49.28,TRUE
+"JobSatPoints_15",24206,49.28,TRUE
+"JobSatPoints_16",24206,49.28,TRUE
+"AIToolDon't plan to use AI for this task",23765,48.38,TRUE
+"DatabaseHaveWorkedWith",23595,48.03,TRUE
+"ToolCountPersonal",23568,47.98,TRUE
+"DevEnvsHaveWorkedWith",23129,47.08,TRUE
+"SO_Actions_1",22882,46.58,TRUE
+"SO_Actions_3",22882,46.58,TRUE
+"SO_Actions_4",22882,46.58,TRUE
+"SO_Actions_5",22882,46.58,TRUE
+"SO_Actions_6",22882,46.58,TRUE
+"SO_Actions_9",22882,46.58,TRUE
+"SO_Actions_7",22882,46.58,TRUE
+"SO_Actions_10",22882,46.58,TRUE
+"SO_Actions_15",22882,46.58,TRUE
+"AIExplain",22552,45.91,TRUE
+"JobSat",22480,45.76,TRUE
+"LanguageWantToWorkWith",22069,44.93,TRUE
+"ToolCountWork",21541,43.85,TRUE
+"AILearnHow",20899,42.54,TRUE
+"OpSysProfessional use",20265,41.25,TRUE
+"AIHuman",19956,40.62,TRUE
+"OfficeStackAsyncHaveWorkedWith",19293,39.27,TRUE
+"CommPlatformHaveWorkedWith",19085,38.85,TRUE
+"AIModelsChoice",18913,38.5,TRUE
+"SOFriction",18360,37.38,TRUE
+"DevEnvsChoice",18072,36.79,TRUE
+"WebframeChoice",17959,36.56,TRUE
+"PlatformChoice",17890,36.42,TRUE
+"OpSysPersonal use",17735,36.1,TRUE
+"AIFrustration",17632,35.89,TRUE
+"LanguageHaveWorkedWith",17480,35.58,TRUE
+"AIAgentChange",17476,35.58,TRUE
+"DatabaseChoice",17464,35.55,TRUE
+"SOComm",17445,35.51,TRUE
+"AIAgents",17233,35.08,TRUE
+"LanguageChoice",16938,34.48,TRUE
+"SOPartFreq",16923,34.45,TRUE
+"SODuration",16526,33.64,TRUE
+"SOVisitFreq",16443,33.47,TRUE
+"SOAccount",16356,33.3,TRUE
+"ICorPM",15912,32.39,TRUE
+"AIComplex",15873,32.31,TRUE
+"AIAcc",15859,32.28,TRUE
+"AISent",15689,31.94,TRUE
+"LearnCode",15607,31.77,TRUE
+"Industry",15516,31.59,TRUE
+"AISelect",15437,31.43,TRUE
+"RemoteWork",15376,31.3,TRUE
+"OrgSize",14979,30.49,TRUE
+"TechOppose_1",14896,30.32,TRUE
+"TechOppose_2",14896,30.32,TRUE
+"TechOppose_3",14896,30.32,TRUE
+"TechOppose_5",14896,30.32,TRUE
+"TechOppose_7",14896,30.32,TRUE
+"TechOppose_9",14896,30.32,TRUE
+"TechOppose_11",14896,30.32,TRUE
+"TechOppose_13",14896,30.32,TRUE
+"TechOppose_16",14896,30.32,TRUE
+"TechOppose_15",14896,30.32,TRUE
+"Country",13721,27.93,TRUE
+"Currency",13721,27.93,TRUE
+"NewRole",13632,27.75,TRUE
+"TechEndorse_1",13180,26.83,TRUE
+"TechEndorse_2",13180,26.83,TRUE
+"TechEndorse_3",13180,26.83,TRUE
+"TechEndorse_4",13180,26.83,TRUE
+"TechEndorse_5",13180,26.83,TRUE
+"TechEndorse_6",13180,26.83,TRUE
+"TechEndorse_7",13180,26.83,TRUE
+"TechEndorse_8",13180,26.83,TRUE
+"TechEndorse_9",13180,26.83,TRUE
+"TechEndorse_13",13180,26.83,TRUE
+"AIThreat",13082,26.63,TRUE
+"PurchaseInfluence",11721,23.86,TRUE
+"TechEndorseIntro",11603,23.62,TRUE
+"WorkExp",6279,12.78,TRUE
+"YearsCode",6123,12.46,TRUE
+"DevType",5487,11.17,TRUE
+"EmploymentAddl",4303,8.76,TRUE
+"LearnCodeAI",3970,8.08,TRUE
+"LearnCodeChoose",2322,4.73,TRUE
+"EdLevel",1036,2.11,TRUE
+"Employment",846,1.72,TRUE
+"ï»¿ResponseId",NA,NA,NA
+"MainBranch",NA,NA,NA
+"Age",NA,NA,NA

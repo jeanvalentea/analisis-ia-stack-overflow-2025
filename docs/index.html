@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Análisis descriptivo de uso y confianza en herramientas de IA por rol y experiencia en la Stack Overflow Developer Survey 2025.">
+  <title>Uso y confianza en IA · Stack Overflow Survey 2025</title>
+  <style>
+    :root { --ink:#172a3a; --muted:#526777; --teal:#0c716b; --teal-dark:#075550; --bg:#f3f7f7; --line:#d9e4e6; --card:#fff; --soft:#e7f2f0; --gold:#d49c3d; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    a { color:#075d73; }
+    .wrap { max-width:1120px; margin:auto; padding:24px; }
+    header, main, footer { background:var(--card); border:1px solid var(--line); border-radius:18px; box-shadow:0 12px 36px #102a3910; }
+    header { padding:clamp(28px,6vw,64px); margin:24px 0; border-top:8px solid var(--teal); }
+    .eyebrow { color:var(--teal); font-size:.82rem; font-weight:750; letter-spacing:.08em; text-transform:uppercase; }
+    h1 { max-width:800px; margin:.2em 0; font-size:clamp(2.2rem,6vw,4.2rem); line-height:1.06; letter-spacing:-.04em; }
+    h2 { margin-top:2.2em; color:var(--teal-dark); font-size:clamp(1.45rem,3vw,2rem); line-height:1.2; }
+    h3 { color:var(--teal-dark); margin-top:1.5em; }
+    .lead { max-width:850px; color:#344f60; font-size:1.15rem; }
+    .question { margin:24px 0 0; padding:18px 20px; background:var(--soft); border-left:4px solid var(--teal); border-radius:10px; font-weight:650; }
+    nav { display:flex; flex-wrap:wrap; gap:10px 18px; margin-top:24px; font-size:.94rem; }
+    nav a { text-decoration:none; font-weight:650; }
+    main { padding:clamp(22px,4vw,52px); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:14px; margin:22px 0; }
+    .stat { padding:18px; border:1px solid var(--line); border-radius:12px; background:#fbfdfd; }
+    .stat strong { display:block; font-size:1.65rem; color:var(--teal-dark); }
+    .stat span { display:block; color:var(--muted); font-size:.92rem; }
+    .note { margin:20px 0; padding:16px 20px; background:#fff7e8; border-left:4px solid var(--gold); border-radius:10px; }
+    figure { margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:14px; background:#fff; }
+    figure img { display:block; width:100%; height:auto; border-radius:8px; }
+    figcaption { margin-top:12px; color:var(--muted); font-size:.95rem; }
+    table { width:100%; border-collapse:collapse; margin:18px 0 26px; font-size:.95rem; }
+    th,td { padding:10px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+    th { background:#edf5f3; color:var(--teal-dark); }
+    td.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+    ul { padding-left:1.25rem; }
+    li { margin:.55em 0; }
+    .muted { color:var(--muted); }
+    footer { margin:24px 0; padding:20px 28px; color:var(--muted); font-size:.92rem; }
+    @media(max-width:640px) { .wrap { padding:12px; } header,main { border-radius:12px; } table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Proyecto de ciencia de datos · R</p>
+    <h1>Uso de IA y confianza en sus resultados</h1>
+    <p class="lead">Análisis descriptivo de respuestas a la Stack Overflow Developer Survey 2025. Comparamos frecuencia de uso y confianza declarada con la experiencia profesional y el rol.</p>
+    <p class="question">¿Cómo se relacionan el uso de herramientas de IA y la confianza en sus resultados con el rol y los años de experiencia profesional de las personas encuestadas en 2025?</p>
+    <nav aria-label="Navegación del informe">
+      <a href="#datos">Datos y limpieza</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#figuras">Gráficos</a>
+      <a href="#limites">Limitaciones y ética</a>
+      <a href="#futuro">Trabajo futuro</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="datos">
+      <h2>Datos y limpieza</h2>
+      <div class="grid" aria-label="Resumen de calidad de los datos">
+        <div class="stat"><strong>49.123 × 170</strong><span>Filas y columnas del CSV original</span></div>
+        <div class="stat"><strong>139 × 6</strong><span>Filas y columnas del esquema oficial</span></div>
+        <div class="stat"><strong>49.123</strong><span>Filas después de eliminar duplicados exactos</span></div>
+        <div class="stat"><strong>30.715</strong><span>Respuestas completas en las cuatro variables principales</span></div>
+      </div>
+      <p>La lectura del archivo registró 4.381.271 celdas faltantes. Se conservaron: no se imputaron valores ni se transformaron faltantes en “no usa” o “desconfía”. No se encontraron duplicados exactos ni ResponseId repetidos: quedaron 49.123 filas antes y después de la regla de deduplicación. El análisis de experiencia añade una variable derivada, banda_experiencia, por lo que la tabla de trabajo pasa a 171 columnas. Las comparaciones por experiencia excluyen WorkExp vacío o menor que un año.</p>
+      <p>R leyó WorkExp como entero y AISelect, AIAcc y DevType como texto. El código comprobó en survey_results_schema.csv que las cuatro variables están descritas. En esta copia, DevType no contiene separadores de roles múltiples; si otra versión los incluyera, el script separaría los roles conservando ResponseId.</p>
+      <h3>Faltantes en las variables principales</h3>
+      <table>
+        <thead><tr><th>Variable</th><th>Faltantes</th><th>Porcentaje</th><th>Uso en el análisis</th></tr></thead>
+        <tbody>
+          <tr><td>AIAcc</td><td class="num">15.859</td><td class="num">32,28%</td><td>Se omiten solo de los gráficos que requieren confianza observada.</td></tr>
+          <tr><td>AISelect</td><td class="num">15.437</td><td class="num">31,43%</td><td>Se omiten solo de los gráficos que requieren respuesta de uso.</td></tr>
+          <tr><td>WorkExp</td><td class="num">6.279</td><td class="num">12,78%</td><td>Sin banda de experiencia; se conserva el registro.</td></tr>
+          <tr><td>DevType</td><td class="num">5.487</td><td class="num">11,17%</td><td>Se omiten del análisis por rol; no afecta las figuras por experiencia.</td></tr>
+        </tbody>
+      </table>
+      <p>Las bases son específicas de cada pregunta o cruce. Las tablas de outputs conservan los denominadores. Se suprimen cortes con menos de 30 respuestas; para los porcentajes binarios del mapa de calor se requieren al menos 30 respuestas tanto en el grupo de confianza como en el complemento.</p>
+    </section>
+
+    <section id="resultados">
+      <h2>Resultados descriptivos</h2>
+      <p>En esta copia, la opción “Yes, I use AI tools daily” baja de 52,74% entre quienes reportan 1–2 años de experiencia a 39,66% en el grupo de 21 o más años. La opción “No, and I don't plan to” sube de 14,63% a 20,12% entre esos mismos grupos.</p>
+      <p>En la pregunta de confianza, “Somewhat trust” se mantiene cerca de 30% en los grupos hasta 20 años y marca 27,75% para 21 o más años. “Highly trust” tiene una frecuencia menor, entre 2,58% y 3,46%. La escala se mantiene en sus cinco respuestas originales para no ocultar esas diferencias.</p>
+      <table>
+        <thead><tr><th>Experiencia profesional</th><th>Base para AISelect</th><th>Base para AIAcc</th></tr></thead>
+        <tbody>
+          <tr><td>1–2 años</td><td class="num">3.083</td><td class="num">3.024</td></tr>
+          <tr><td>3–5 años</td><td class="num">4.938</td><td class="num">4.861</td></tr>
+          <tr><td>6–10 años</td><td class="num">6.876</td><td class="num">6.797</td></tr>
+          <tr><td>11–20 años</td><td class="num">8.982</td><td class="num">8.909</td></tr>
+          <tr><td>21 o más años</td><td class="num">7.211</td><td class="num">7.158</td></tr>
+        </tbody>
+      </table>
+      <p>El mapa de calor permite ver asociaciones por rol y experiencia entre las celdas publicables. En los cortes mostrados, la proporción que expresa confianza va de 18,9% a 54,3%. No todos los roles tienen todas las bandas visibles, debido a las reglas de base mínima.</p>
+      <div class="note"><strong>Lectura correcta:</strong> son diferencias descriptivas entre personas que contestaron cada pregunta. No indican que la experiencia o el rol provoquen el uso de IA o la confianza.</div>
+    </section>
+
+    <section id="figuras">
+      <h2>Gráficos</h2>
+      <figure>
+        <img src="assets/01_uso_experiencia.png" alt="Barras apiladas al 100 por ciento con cinco respuestas de uso de IA para bandas de experiencia de 1–2, 3–5, 6–10, 11–20 y 21 o más años.">
+        <figcaption><strong>Figura 1. Uso de IA según experiencia.</strong> Variables: AISelect y WorkExp. Las barras muestran las cinco respuestas originales de frecuencia o intención. Se omite una banda si alguna categoría tiene menos de 30 respuestas; la base se informa en la tabla anterior.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/02_uso_rol_experiencia.png" alt="Paneles de barras apiladas al 100 por ciento que comparan categorías de uso de IA por rol y banda de experiencia.">
+        <figcaption><strong>Figura 2. Uso por rol y experiencia.</strong> Variables: AISelect, DevType y WorkExp. Se consideran roles con al menos 200 respuestas totales; en cada panel se muestran solo las bandas donde todas las opciones de AISelect tienen n≥30. La tabla uso_por_rol_experiencia.csv registra cantidad y base para cada categoría.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/03_confianza_experiencia.png" alt="Barras apiladas al 100 por ciento con los cinco niveles originales de confianza en IA según banda de experiencia.">
+        <figcaption><strong>Figura 3. Confianza según experiencia.</strong> Variables: AIAcc y WorkExp. Conserva los cinco niveles originales de confianza. Una banda se publica solo cuando cada nivel alcanza n≥30.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/04_confianza_rol_experiencia.png" alt="Mapa de calor de la proporción que expresa confianza en herramientas de IA por rol y banda de experiencia; las celdas pequeñas se identifican como suprimidas.">
+        <figcaption><strong>Figura 4. Confianza por rol y experiencia.</strong> Variables: AIAcc, DevType y WorkExp. Confianza combina “Somewhat trust” y “Highly trust”. Se muestran los 15 roles más frecuentes; cada celda publicada incluye n y porcentaje. Las celdas sin base suficiente se suprimen.</figcaption>
+      </figure>
+      <p class="muted">Los PNG y CSV agregados los produce exploracion_proyecto_IA.R. Esta página HTML es un archivo separado que se actualiza manualmente; el script de R no la genera.</p>
+    </section>
+
+    <section id="limites">
+      <h2>Limitaciones y ética</h2>
+      <ul>
+        <li>La participación es voluntaria; puede existir autoselección y las respuestas no constituyen una muestra aleatoria de todos los desarrolladores.</li>
+        <li>Las respuestas son autoinformadas y transversales. No permiten inferir causalidad ni generalizar automáticamente a toda la población.</li>
+        <li>WorkExp vacío puede significar cero años, porque el cuestionario pide dejar el cero en blanco, o falta de respuesta.</li>
+        <li>Los grupos de rol pueden solaparse si una respuesta contiene varios roles.</li>
+        <li>Se publican agregados, no microdatos ni texto libre. Las celdas menores de 30 se omiten y las respuestas pequeñas del mapa de calor se suprimen.</li>
+      </ul>
+      <p>La encuesta se obtuvo desde la fuente de Stack Overflow. El archivo público no se incluye en el repositorio. La licencia oficial de datos se indica como ODbL 1.0 y los contenidos individuales como DbCL 1.0; la licencia de la copia específica en Kaggle no se confirmó.</p>
+      <p>Fuentes: <a href="https://survey.stackoverflow.co/2025/">Stack Overflow Developer Survey 2025</a> · <a href="https://www.kaggle.com/datasets/edoardogalli/stack-overflow-annual-developer-survey-2025">copia del dataset en Kaggle</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a> · <a href="https://opendatacommons.org/licenses/dbcl/1-0/">DbCL 1.0</a>.</p>
+    </section>
+
+    <section id="futuro">
+      <h2>Posible trabajo futuro: clasificación supervisada</h2>
+      <p>Podría clasificarse AIAcc usando sus cinco niveles como resultado, con AISelect, WorkExp y DevType como predictores. Antes habría que tratar faltantes y desbalance, decidir si se agrupan niveles, codificar los roles y particionar por ResponseId antes de cualquier expansión. Macro-F1, exactitud balanceada y matriz de confusión permitirían evaluar el modelo frente a una referencia simple.</p>
+      <p>El modelo no forma parte de este proyecto descriptivo inicial. Una buena predicción tampoco demostraría causalidad ni permitiría afirmar qué confía una persona en particular.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Informe estático del proyecto de ciencia de datos. Los resultados corresponden a la copia del archivo revisada y pueden cambiar si cambia la fuente o su versión.</p>
+  </footer>
+</div>
+</body>
+</html>
